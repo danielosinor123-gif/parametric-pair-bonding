@@ -1,7 +1,7 @@
 # FIRST WAVE OUTREACH — READY TO SEND
 ### Parametric Pair Bonding (PPB) — send in this order, one per subfield
 
-**Before ANY email:** upload the whole `parametric_pair_bonding` folder to GitHub/Zenodo and paste that link into every `[LINK]` placeholder below.
+**Before ANY email:** upload the whole `parametric_pair_bonding` folder to GitHub/Zenodo and paste that link into every `https://github.com/danielosinor123-gif/parametric-pair-bonding` placeholder below.
 
 **Golden rules for all 5 emails:**
 - Attach ONLY the 3 files listed for that person. Never all 11.
@@ -32,7 +32,7 @@ Order: 1 Croshaw (STM-H platform) → 2 Nishida (nano-FTIR measurement) → 3 O'
 > 1. For Si(100)-2×1:H (your HL surface), is the relevant pump depth reachable with realistic mid-IR tip fields, in your judgment?
 > 2. Does in-situ H/D contrast (TERS/IETS) exist in your setup well enough to run the isotope-tongue test?
 >
-> I have a 1-page concept note and a gate-by-gate validation plan attached, plus runnable classical/quantum code here: [LINK]. A one-line "threshold unreachable because X" would be as valuable as a yes.
+> I have a 1-page concept note and a gate-by-gate validation plan attached, plus runnable classical/quantum code here: https://github.com/danielosinor123-gif/parametric-pair-bonding. A one-line "threshold unreachable because X" would be as valuable as a yes.
 >
 > Thank you for the automated-HL papers — they made this look testable rather than speculative.
 >
@@ -41,7 +41,7 @@ Order: 1 Croshaw (STM-H platform) → 2 Nishida (nano-FTIR measurement) → 3 O'
 > [City, Country]
 > [Your email]
 
-Follow-up (day 7–10): "…floating this up. My one question was whether the 2ω0 pump threshold looks reachable on Si(100):H in your judgment. Simulations: [LINK]."
+Follow-up (day 7–10): "…floating this up. My one question was whether the 2ω0 pump threshold looks reachable on Si(100):H in your judgment. Simulations: https://github.com/danielosinor123-gif/parametric-pair-bonding."
 
 ---
 
@@ -62,14 +62,14 @@ Follow-up (day 7–10): "…floating this up. My one question was whether the 2�
 >
 > My specific question: **at single-bond / monolayer scale, can nano-FTIR (or your anti-Stokes scheme) resolve a tongue-shaped resonance of width ~h/4, or would the near-field averaging wash it out?**
 >
-> Concept note + Figs. 1 & 4 attached; code here: [LINK]. A short "washes out because…" is genuinely useful to me.
+> Concept note + Figs. 1 & 4 attached; code here: https://github.com/danielosinor123-gif/parametric-pair-bonding. A short "washes out because…" is genuinely useful to me.
 >
 > Kind regards,
 > [YOUR FULL NAME]
 > [City, Country]
 > [Your email]
 
-Follow-up (day 7–10): "…my one question was whether nano-FTIR at this scale can resolve a ~h/4-wide tongue, or near-field averaging kills it. Simulations: [LINK]."
+Follow-up (day 7–10): "…my one question was whether nano-FTIR at this scale can resolve a ~h/4-wide tongue, or near-field averaging kills it. Simulations: https://github.com/danielosinor123-gif/parametric-pair-bonding."
 
 ---
 
@@ -88,7 +88,7 @@ Follow-up (day 7–10): "…my one question was whether nano-FTIR at this scale 
 >
 > I understand EMSL's mission is DOE Biological & Environmental Research and that user projects are merit-reviewed through open calls. So my specific question is simply: **could a proposal on parametric vibrational excitation / isotope-selective surface chemistry be in scope for an EMSL call (e.g. Exploratory Research), or is it clearly out of mission and I should not take your time?**
 >
-> Attached: 1-page concept note + tongue figure. Code/simulations: [LINK]. If a short LOI conversation is the right next step, I am happy to follow your process.
+> Attached: 1-page concept note + tongue figure. Code/simulations: https://github.com/danielosinor123-gif/parametric-pair-bonding. If a short LOI conversation is the right next step, I am happy to follow your process.
 >
 > Thank you for considering it,
 > [YOUR FULL NAME]
@@ -114,14 +114,14 @@ Follow-up (day 10–14): "…staff guidance appreciated — in scope for an EMSL
 >
 > I am an independent researcher without a university affiliation, so my specific question is: **does Sandia APAM accept external user proposals (including from unaffiliated proposers) for STM lithography time, and if so what is the entry step?** If the answer is "only via a university partner," that is also a complete answer for me.
 >
-> Attached: concept note, validation plan, tongue figure. Runnable simulations: [LINK].
+> Attached: concept note, validation plan, tongue figure. Runnable simulations: https://github.com/danielosinor123-gif/parametric-pair-bonding.
 >
 > Kind regards,
 > [YOUR FULL NAME]
 > [City, Country]
 > [Your email]
 
-Follow-up (day 7–10): "…my one question was the user-proposal entry route for an unaffiliated proposer on the APAM STM. Simulations: [LINK]."
+Follow-up (day 7–10): "…my one question was the user-proposal entry route for an unaffiliated proposer on the APAM STM. Simulations: https://github.com/danielosinor123-gif/parametric-pair-bonding."
 
 ---
 
@@ -142,14 +142,14 @@ Follow-up (day 7–10): "…my one question was the user-proposal entry route fo
 >
 > My specific question: **is that witness feasible in your MCBJ noise setup (higher-bias/higher-frequency as in your current programme), or would heating swamp the pair correlation beyond recovery?**
 >
-> Concept note + pair/quantum figures attached; runnable code: [LINK]. I completely understand if this is too far from your programme — a one-line feasibility judgment would still help enormously.
+> Concept note + pair/quantum figures attached; runnable code: https://github.com/danielosinor123-gif/parametric-pair-bonding. I completely understand if this is too far from your programme — a one-line feasibility judgment would still help enormously.
 >
 > With thanks for the MCBJ method itself,
 > [YOUR FULL NAME]
 > [City, Country]
 > [Your email]
 
-Follow-up (day 10–14, ONE only): "…my one question was feasibility of a pair-correlation shot-noise witness in MCBJ. Simulations: [LINK]. Thank you for considering it."
+Follow-up (day 10–14, ONE only): "…my one question was feasibility of a pair-correlation shot-noise witness in MCBJ. Simulations: https://github.com/danielosinor123-gif/parametric-pair-bonding. Thank you for considering it."
 
 ---
 

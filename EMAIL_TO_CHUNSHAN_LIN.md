@@ -6,9 +6,8 @@
 
 ## 1. Before you send (2 minutes)
 
-1. Upload the full project folder to a public link so he can click it:
-   - GitHub repo, OR Zenodo, OR alphaXiv
-   - This link goes in the PS line of the email. Do NOT send it without a working link.
+1. DONE — public repo (link already pasted into the email below):
+   - https://github.com/danielosinor123-gif/parametric-pair-bonding
 2. Attach ONLY these 3 files (not all 11 — he will not open a large zip):
    - `PPB_CONCEPT_NOTE.md` — better: export to PDF if you can
    - `ppb_fig1_tongue.png` — the isotope tongue (your strongest figure)
@@ -42,7 +41,7 @@ My specific question for you: **does the mapping of your "mass-dependent band + 
 
 I would value a short reply on that point more than anything else. If you think the analogy is sound, I would also welcome your view on whether a short joint note on the cross-domain mechanism would interest you — no pressure at all if not.
 
-Code, figures, and 1-page concept note: [PASTE YOUR GITHUB/ZENODO LINK HERE]
+Code, figures, and 1-page concept note: https://github.com/danielosinor123-gif/parametric-pair-bonding
 
 Thank you for the paper — it is the first quantum-gravity paper I have been able to build something concrete on.
 
